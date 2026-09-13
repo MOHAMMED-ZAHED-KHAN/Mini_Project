@@ -6,9 +6,7 @@ it into text using **Google Speech Recognition**, and uses **text-to-speech** to
 workflow.
 
 The system supports key email actions including **sending emails, reading recent inbox messages, and managing
-attachments**. Users can interact with the assistant using simple voice commands such as **SEND, READ, and EXIT**. The
-application connects to Gmail services using **SMTP, IMAP, and the Gmail API**, making it a practical hands-free email
-automation tool.
+attachments**. Users can interact with the assistant using simple voice commands such as **SEND, READ, and EXIT**.The application connects to Gmail services using **SMTP and IMAP** for the main voice workflow, along with a **Gmail API** implementation for email and attachment handling.
 
 ---
 
@@ -289,7 +287,6 @@ Recent Emails
 | Technology | Purpose |
 |---|---|
 | **`SMTP_SSL`** | Establishes a secure SSL connection with Gmail's SMTP server for sending emails. |
-| **STARTTLS** | Upgrades an SMTP connection to a secure TLS connection for encrypted email communication. |
 | **IMAP Inbox Retrieval** | Retrieves recent email messages from the user's Gmail inbox. |
 | **Gmail API Message Sending** | Enables email messages to be constructed, encoded, and sent programmatically through the Gmail API. |
 | **OAuth2 Token-Based Authentication** | Uses access and refresh tokens to authenticate with Google APIs. |
