@@ -935,4 +935,4 @@ If you found this project useful or interesting, consider giving the repository 
 
 **GitHub Repository:**
 
-https://github.com/MOHAMMED-ZAHED-KHAN/Mini_Project/tree/main/ZAHED_INDEPENDENT_PROJECT_Voice-Based-Email-main
+https://github.com/MOHAMMED-ZAHED-KHAN/Voice-Based-Email-System
